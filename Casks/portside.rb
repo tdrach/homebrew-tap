@@ -1,6 +1,6 @@
 cask "portside" do
-  version "0.4.0"
-  sha256 "6439fcf6c561cb51ebbe2b56e34cb51876ddb232e73f8c5532fda3fad8b7bf3e"
+  version "0.5.0"
+  sha256 "7aa258e56d7e2ef2f64e3c5b7ddbff120a8e69c7d9aa268893c97740cd94de19"
 
   url "https://github.com/sbtrct/portside/releases/download/v#{version}/Portside-#{version}.dmg"
   name "Portside"
